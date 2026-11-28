@@ -7,7 +7,7 @@
 
 Comparação experimental do tempo de execução do **Quick Sort recursivo**, do **Quick Sort iterativo** e do **Merge Sort**, com número de repetições estimado para erro de 5% e 95% de confiança, intervalos de confiança, ANOVA e teste de Tukey.
 
-Trabalho 2 da disciplina de **Análise de Algoritmos** (Prof. Artur Ricardo Bizon), Departamento de Sistemas e Computação, FURB.
+Trabalho 2 da disciplina de **Análise de Algoritmos** (Prof. Artur Ricardo Bizon), Ciências da Computação, FURB.
 
 **Autores:** Miguel Davi Serpa Wust e Gustavo Dala Rosa Bacca
 
