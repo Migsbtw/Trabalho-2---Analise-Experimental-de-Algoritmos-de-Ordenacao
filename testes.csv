@@ -1,0 +1,37 @@
+N,teste,comparacao,estatistica_ou_dif,p_valor
+10000,sobreposicao_IC,QuickRec x QuickIter,nao,
+10000,sobreposicao_IC,QuickRec x MergeSort,nao,
+10000,sobreposicao_IC,QuickIter x MergeSort,nao,
+10000,shapiro,QuickRec,0.9025,0.2333
+10000,shapiro,QuickIter,0.9849,0.9859
+10000,shapiro,MergeSort,0.9526,0.6987
+10000,levene,todos,6.3367,0.005542
+10000,anova,todos,19940.5277,1.618e-43
+10000,kruskal,todos,25.8065,2.49e-06
+10000,tukey,QuickRec - QuickIter,-0.000921,9.248e-08
+10000,tukey,QuickRec - MergeSort,-0.021259,0
+10000,tukey,QuickIter - MergeSort,-0.020338,0
+50000,sobreposicao_IC,QuickRec x QuickIter,nao,
+50000,sobreposicao_IC,QuickRec x MergeSort,nao,
+50000,sobreposicao_IC,QuickIter x MergeSort,nao,
+50000,shapiro,QuickRec,0.9540,0.7157
+50000,shapiro,QuickIter,0.5970,5.095e-05
+50000,shapiro,MergeSort,0.8470,0.05343
+50000,levene,todos,0.9981,0.3818
+50000,anova,todos,12653.7343,7.47e-41
+50000,kruskal,todos,25.8065,2.49e-06
+50000,tukey,QuickRec - QuickIter,-0.002645,0.01054
+50000,tukey,QuickRec - MergeSort,-0.116735,0
+50000,tukey,QuickIter - MergeSort,-0.114090,0
+100000,sobreposicao_IC,QuickRec x QuickIter,nao,
+100000,sobreposicao_IC,QuickRec x MergeSort,nao,
+100000,sobreposicao_IC,QuickIter x MergeSort,nao,
+100000,shapiro,QuickRec,0.6624,0.0003093
+100000,shapiro,QuickIter,0.9203,0.3591
+100000,shapiro,MergeSort,0.9154,0.3206
+100000,levene,todos,1.3876,0.2669
+100000,anova,todos,12270.6993,1.131e-40
+100000,kruskal,todos,23.4839,7.953e-06
+100000,tukey,QuickRec - QuickIter,-0.007709,0.0007809
+100000,tukey,QuickRec - MergeSort,-0.254059,0
+100000,tukey,QuickIter - MergeSort,-0.246350,0
